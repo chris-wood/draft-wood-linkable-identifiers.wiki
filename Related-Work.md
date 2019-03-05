@@ -1,5 +1,3 @@
-Related folks: MT, Stephen Farrell, Fernando Gont, DKG, Tommy Pauly, Tom Herbert, Erik, Lorenzo
-
 Drafts:
 - https://datatracker.ietf.org/doc/draft-gont-6man-non-stable-iids/
 - https://datatracker.ietf.org/doc/draft-ietf-6man-rfc4941bis/
